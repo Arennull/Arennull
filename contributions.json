@@ -1,12 +1,12 @@
 {
  "user": "Arennull",
- "generated_at": "2026-11-21T12:43:33+00:00",
- "total": 7602,
+ "generated_at": "2026-11-22T12:38:36+00:00",
+ "total": 7669,
  "max_day": 163,
  "current_streak": {
-  "length": 48,
+  "length": 49,
   "start": "2026-10-05",
-  "end": "2026-11-21"
+  "end": "2026-11-22"
  },
  "longest_streak": {
   "length": 54,
@@ -14,41 +14,6 @@
   "end": "2026-08-31"
  },
  "days": [
-  {
-   "date": "2025-11-16",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-17",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-18",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-19",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-20",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-21",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-22",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-23",
    "count": 0,
@@ -1866,7 +1831,12 @@
   },
   {
    "date": "2026-11-21",
-   "count": 14,
+   "count": 51,
+   "level": 2
+  },
+  {
+   "date": "2026-11-22",
+   "count": 30,
    "level": 1
   }
  ]
